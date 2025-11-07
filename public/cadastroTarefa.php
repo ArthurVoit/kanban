@@ -2,8 +2,6 @@
 
  include '../config/db.php';
 
- session_start();
-
 $register_msg = "";
 if($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['register'])){
     $new_user = $_POST['new_username'] ?? "";
@@ -33,12 +31,12 @@ if($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['register'])){
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Cadastro</title>
 </head>
 <body>
     
-    <form method="post">
-        <h2>Bem-vindo, <?= $_SESSION[""] ?>!</h2>
+    <for method="post">
         <h3>Cadastrar Nova Tarefa</h3>
         <?php if($register_msg):  ?> <p> <?= $register_msg ?> </p> <?php endif; ?>
         <input type="text" name="nome" placeholder="Nome" required>

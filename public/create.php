@@ -7,7 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $name = $_POST['name'];
     $email = $_POST['email'];
 
-    $sql = " INSERT INTO usuario (name,email) VALUE ('$name','$email')";
+    $sql = " INSERT INTO usuario (nome_usuario,email_usuario) VALUE ('$name','$email')";
 
     if ($conn->query($sql) === true) {
         echo "Novo registro criado com sucesso.";
@@ -24,7 +24,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name"viewport" content="width=device-width, initial-scale=1.0">
     <title>Create</title>
 </head>
 

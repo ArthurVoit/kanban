@@ -9,7 +9,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $usuario_digitado = $_POST['usuario'];
     $email_digitado = $_POST['email'];
 
-    if ($usuario_digitado === 'admin' && $email_digitado === '123') {
+    if ($usuario_digitado === 'admin' && $email_digitado === 'abcd@') {
 
         $_SESSION['logado'] = true;
         $_SESSION['usuario'] = $usuario_digitado; 

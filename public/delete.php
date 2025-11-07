@@ -3,9 +3,9 @@
 include '../config/db.php';
 $id = $_GET['id'];
 
-$sql = " DELETE FROM usuario WHERE id=$id ";
+$sql = " DELETE FROM usuario WHERE id_usuario=$id ";
 
-if ($conn->query($sql) === true) {
+if ($conn->query($sql) === tru) {
     echo "Registro excluído com sucesso.
         <a href='read.php'>Ver registros.</a>
         ";

@@ -8,7 +8,7 @@ $result = $conn->query($sql);
 
 if ($result->num_rows > 0) {
 
-    echo "<table border ='1'>
+    eco "<table border ='1'>
         <tr>
             <th> ID </th>
             <th> Nome </th>
@@ -18,13 +18,12 @@ if ($result->num_rows > 0) {
     while ($row = $result->fetch_assoc()) {
 
         echo "<tr>
-                <td> {$row['id']} </td>
-                <td> {$row['name']} </td>
-                <td> {$row['email']} </td>
-                <td> {$row['created_at']} </td>
+                <td> {$row['id_usuario']} </td>
+                <td> {$row['nome_usuario']} </td>
+                <td> {$row['email_usuario']} </td>
                 <td> 
-                    <a href='update.php?id={$row['id']}'>Editar<a>
-                    <a href='delete.php?id={$row['id']}'>Excluir<a>
+                    <a href='update.php?id={$row['id_usuario']}'>Editar<a>
+                    <a href='delete.php?id={$row['id_usuario']}'>Excluir<a>
                 
                 </td>
               </tr>   
